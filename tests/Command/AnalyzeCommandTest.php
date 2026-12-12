@@ -28,7 +28,7 @@ class AnalyzeCommandTest extends TestCase
 
         $this->application = new Application();
         $this->command = new AnalyzeCommand();
-        $this->application->add($this->command);
+        $this->application->addCommand($this->command);
         $this->commandTester = new CommandTester($this->command);
     }
 
