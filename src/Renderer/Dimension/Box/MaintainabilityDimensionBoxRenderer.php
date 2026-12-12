@@ -147,9 +147,9 @@ final class MaintainabilityDimensionBoxRenderer extends AbstractDimensionBoxRend
             return '<fg=yellow>'.str_repeat('█', $filled).'</>';
         } elseif ($risk >= 0.35) {
             return '<fg=cyan>'.str_repeat('█', $filled).'</>';
-        } else {
-            return '<fg=green>'.str_repeat('█', max(1, $filled)).'</>';
         }
+
+        return '<fg=green>'.str_repeat('█', max(1, $filled)).'</>';
     }
 
     private function getRiskIndicator(float $risk): string
@@ -160,9 +160,9 @@ final class MaintainabilityDimensionBoxRenderer extends AbstractDimensionBoxRend
             return '🟠';
         } elseif ($risk >= 0.35) {
             return '🟡';
-        } else {
-            return '🟢';
         }
+
+        return '🟢';
     }
 
     private function pct(float $ratio): string

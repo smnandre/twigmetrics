@@ -23,6 +23,6 @@ if (null === $file) {
 require_once $file;
 
 $application = new Application('Twig Metrics');
-$application->add($command = new AnalyzeCommand());
+$application->addCommand($command = new AnalyzeCommand());
 $application->setDefaultCommand($command->getName(), true);
 $application->run();
