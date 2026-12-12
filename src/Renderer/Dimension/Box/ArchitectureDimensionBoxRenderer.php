@@ -153,9 +153,9 @@ final class ArchitectureDimensionBoxRenderer extends AbstractDimensionBoxRendere
             return str_repeat('█', min(3, max(1, $intensity)));
         } elseif ($ratio < 0.7) {
             return str_repeat('█', min(5, max(4, $intensity)));
-        } else {
-            return str_repeat('█', min(8, max(6, $intensity)));
         }
+
+        return str_repeat('█', min(8, max(6, $intensity)));
     }
 
     private function blockUsageBar(int $count, int $max, int $width): string
